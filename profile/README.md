@@ -20,11 +20,11 @@ FairQuanta exists to ensure that objective serves human wellbeing. We're buildin
 
 ## Computational Psychodynamics
 
-Our research engine is **Computational Psychodynamics (CP)**—an observation-first methodology that models personality as dynamic time series rather than static traits.
+Our research engine is **Computational Psychodynamics (ComPsyD)**—an observation-first methodology that models personality as dynamic time series rather than static traits.
 
 Psychology's measurement habits (self-report plus static models) are too brittle for high-stakes inference. AI will operationalize psychometrics whether we're ready or not. CP offers a better path.
 
-**The CP Method:**
+**The CompPsyD Method:**
 - Ecological behavior streams → Compact state dynamics → Causal influence graphs → Safe control surfaces
 
 **Core Principles:**
